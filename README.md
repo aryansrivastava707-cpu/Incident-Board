@@ -55,7 +55,7 @@
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/aryansrivastava707-cpu/IncidentBoard.git
+git clone https://github.com/aryansrivastava707-cpu/Incident-Board.git
 cd IncidentBoard
 ```
 
