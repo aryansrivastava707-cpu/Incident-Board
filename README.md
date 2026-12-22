@@ -56,7 +56,7 @@
 
 ```bash
 git clone https://github.com/aryansrivastava707-cpu/Incident-Board.git
-cd IncidentBoard
+cd Incident-Board
 ```
 
 ### 2. Create a virtual environment
